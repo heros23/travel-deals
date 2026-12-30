@@ -4,9 +4,9 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
   <title>여행저장소, 오늘의 특가</title>
-  <meta name="description" content="항공·숙소·입장권 실측 최저가를 인포크 번호 그대로 모아 둔 여행저장소 특가 허브." />
+  <meta name="description" content="항공권·숙소·투어·입장권 특가를 번호 그대로 모아 둔 여행저장소 특가 허브. 번호나 지역으로 바로 찾아보세요." />
   <meta property="og:title" content="여행저장소, 오늘의 특가" />
-  <meta property="og:description" content="실측 최저가만 번호순으로 모아 뒀어요." />
+  <meta property="og:description" content="항공권·숙소·투어·입장권 특가를 번호 그대로 모아 뒀어요." />
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://heros23.github.io/travel-deals/" />
   <meta property="og:image" content="https://heros23.github.io/travel-deals/images/29-gyeongju.jpg" />
@@ -103,11 +103,65 @@
     }
     .no-note b { color: var(--accent); }
 
+    .search-box {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      margin: 14px 0 0;
+      padding: 0 10px 0 14px;
+      min-height: 50px;
+      background: var(--surface);
+      border: 1.5px solid var(--line);
+      border-radius: 16px;
+      box-shadow: 0 4px 14px rgba(34, 29, 28, 0.05);
+    }
+    .search-box:focus-within { border-color: var(--chip-active); }
+    .search-ico { flex: 0 0 auto; color: #8f8481; display: inline-flex; }
+    .search-input {
+      flex: 1 1 auto;
+      min-width: 0;
+      border: 0;
+      outline: none;
+      background: transparent;
+      font: inherit;
+      font-size: 15px;
+      font-weight: 600;
+      color: var(--ink);
+      padding: 13px 0;
+    }
+    .search-input::placeholder { color: #a39895; font-weight: 500; font-size: 14px; }
+    .search-input::-webkit-search-cancel-button { display: none; }
+    .search-clear {
+      flex: 0 0 auto;
+      border: 0;
+      background: #efe8e6;
+      color: #6f6461;
+      width: 32px;
+      height: 32px;
+      border-radius: 999px;
+      font-size: 15px;
+      line-height: 1;
+      cursor: pointer;
+      display: none;
+      align-items: center;
+      justify-content: center;
+      font-family: inherit;
+    }
+    .search-clear.show { display: inline-flex; }
+
+    .count {
+      margin: 14px 2px 0;
+      font-size: 12.5px;
+      font-weight: 700;
+      color: var(--muted);
+    }
+    .count b { color: var(--accent); }
+
     .chips {
       display: flex;
       flex-wrap: wrap;
       gap: 8px;
-      margin: 16px 0 10px;
+      margin: 12px 0 10px;
       min-width: 0;
     }
 
@@ -350,18 +404,27 @@
   <main class="wrap">
     <header class="header">
       <h1 class="brand">여행저장소, 오늘의 특가</h1>
-      <p class="sub">항공·숙소·입장권 실측 최저가만 번호순으로 모아 뒀어요.</p>
+      <p class="sub">항공권·숙소·투어·입장권 특가를 번호 그대로 모아 뒀어요.</p>
       <p class="disclosure">이 페이지는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다. 일부 링크는 트립닷컴 제휴 활동의 일환으로 수수료를 제공받습니다.</p>
       <a class="cta-pill" href="https://open.kakao.com/o/gLfPdM0i" target="_blank" rel="noopener">🔥 비밀 특가 카톡방 입장</a>
     </header>
 
-    <div class="no-note">뱃지의 <b>번호</b>는 스레드·프로필 링크(<b>인포크</b>)의 번호와 같아요.</div>
+    <div class="no-note">뱃지의 <b>번호</b>는 스레드에서 쓰던 번호 그대로예요. <b>②~⑩</b> 구번호도 그대로 찾을 수 있어요.</div>
+
+    <div class="search-box">
+      <span class="search-ico" aria-hidden="true">
+        <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><circle cx="11" cy="11" r="7"></circle><path d="M20 20l-3.6-3.6"></path></svg>
+      </span>
+      <input class="search-input" id="search" type="search" inputmode="search" autocomplete="off" enterkeyhint="search" placeholder="상품 번호나 지역 검색 (예: 28, 도쿄, 속초)" aria-label="상품 번호나 지역 검색" />
+      <button class="search-clear" id="searchClear" type="button" aria-label="검색어 지우기">✕</button>
+    </div>
 
     <div class="chips" id="categories" role="tablist" aria-label="여행 카테고리">
       <button class="chip active" data-cat="all" type="button" role="tab" aria-selected="true">전체</button>
+      <button class="chip" data-cat="flight" type="button" role="tab" aria-selected="false">항공권</button>
       <button class="chip" data-cat="domestic" type="button" role="tab" aria-selected="false">국내 숙소</button>
       <button class="chip" data-cat="overseas" type="button" role="tab" aria-selected="false">해외 숙소</button>
-      <button class="chip" data-cat="ticket" type="button" role="tab" aria-selected="false">투어·티켓</button>
+      <button class="chip" data-cat="tour" type="button" role="tab" aria-selected="false">투어·티켓</button>
     </div>
 
     <div class="sorts" id="sorts" role="tablist" aria-label="정렬">
@@ -371,12 +434,15 @@
       <button class="sort-btn" data-sort="latest" type="button" role="tab" aria-selected="false">최신순</button>
     </div>
 
+    <div class="count" id="count" aria-live="polite"></div>
+
     <section class="list" id="list" aria-live="polite"></section>
 
     <footer class="footer">
       <div>가격·할인율은 시점에 따라 달라질 수 있습니다.</div>
-      <div>표시된 금액은 페이지 확인 시점의 실측가이며, 객실·날짜·옵션에 따라 달라질 수 있습니다.</div>
-      <a class="profile-link" href="https://link.inpock.co.kr/awesome_travel" target="_blank" rel="noopener">프로필 링크(인포크)에서 같은 번호로 보기</a>
+      <div>표시된 금액은 등록 시점 가격이며, 객실·날짜·옵션에 따라 달라질 수 있습니다.</div>
+      <div>더 빠른 특가는 비밀 특가 카톡방에서 받아보세요.</div>
+      <a class="profile-link" href="https://open.kakao.com/o/gLfPdM0i" target="_blank" rel="noopener">🔥 비밀 특가 카톡방 입장</a>
     </footer>
   </main>
 
@@ -386,6 +452,9 @@
     let ITEMS = [];
     let activeCat = "all";
     let activeSort = "rank";
+    let query = "";
+
+    const CAT_LABEL = { all: "전체", flight: "항공권", domestic: "국내 숙소", overseas: "해외 숙소", tour: "투어·티켓" };
 
     function esc(s) {
       return String(s).replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
@@ -395,22 +464,47 @@
       return Number(n).toLocaleString("ko-KR") + "원";
     }
 
+    function norm(s) {
+      return String(s == null ? "" : s).toLowerCase().replace(/\s+/g, " ").trim();
+    }
+
+    // 번호(예: 28)는 번호 뱃지와 정확히 일치하는 카드만, 글자(예: 도쿄, 속초)는 제목·지역·뱃지·메타에서 찾습니다.
+    function matches(item, q) {
+      if (!q) return true;
+      const hay = norm([item.no, item.id, item.title, item.badge, item.priceLabel, item.meta, item.source].join(" "));
+      return q.split(" ").filter(Boolean).every((t) => {
+        const bare = t.replace(/번$/, "");
+        if (/^[0-9]+$/.test(bare)) {
+          return norm(item.no).replace(/번$/, "") === bare || String(item.id) === bare;
+        }
+        return hay.includes(t);
+      });
+    }
+
     function render() {
       const list = document.getElementById("list");
-      let rows = ITEMS.filter(x => activeCat === "all" || x.cat === activeCat);
+      const countEl = document.getElementById("count");
+      const q = norm(query);
+      let rows = ITEMS.filter(x => (activeCat === "all" || x.cat === activeCat) && matches(x, q));
       if (activeSort === "rank") rows.sort((a, b) => a.rank - b.rank);
       if (activeSort === "discount") rows.sort((a, b) => b.discount - a.discount || a.rank - b.rank);
-      if (activeSort === "price") rows.sort((a, b) => a.price - b.price || a.rank - b.rank);
+      if (activeSort === "price") rows.sort((a, b) => (a.price == null ? Infinity : a.price) - (b.price == null ? Infinity : b.price) || a.rank - b.rank);
       if (activeSort === "latest") rows.sort((a, b) => b.latest - a.latest);
 
+      countEl.innerHTML = q
+        ? `“<b>${esc(query.trim())}</b>” 검색 결과 <b>${rows.length}건</b>`
+        : `${esc(CAT_LABEL[activeCat] || "전체")} <b>${rows.length}건</b>`;
+
       if (!rows.length) {
-        list.innerHTML = `<div class="empty">이 카테고리에 등록된 특가가 아직 없어요.</div>`;
+        list.innerHTML = q
+          ? `<div class="empty">검색 결과가 없어요.<br>번호(예: 28)나 지역 이름(예: 도쿄, 속초)으로 다시 검색해 보세요.</div>`
+          : `<div class="empty">이 카테고리에 등록된 특가가 아직 없어요.</div>`;
         return;
       }
 
       list.innerHTML = rows.map((item) => `
-        <a class="card" href="${esc(item.href)}" target="_blank" rel="sponsored noopener">
-          <span class="num-badge" aria-label="인포크 번호 ${esc(String(item.id))}번">${esc(item.no || (item.id + "번"))}</span>
+        <a class="card" href="${esc(item.href)}" target="_blank" rel="sponsored noopener" data-id="${esc(String(item.id))}" data-cat="${esc(item.cat)}">
+          <span class="num-badge" aria-label="번호 ${esc(item.no || (item.id + "번"))}">${esc(item.no || (item.id + "번"))}</span>
           <div class="thumb-wrap">
             <img src="${esc(item.img)}" alt="${esc(item.title)}" width="640" height="640" loading="lazy" />
             ${item.badge ? `<span class="tag-on-img">${esc(item.badge)}</span>` : ""}
@@ -419,7 +513,7 @@
             <h2 class="title">${esc(item.title)}</h2>
             <div class="price-row">
               ${item.discount > 0 ? `<span class="discount">${esc(String(item.discount))}%</span>` : ""}
-              <span class="price">${esc(item.priceLabel || (won(item.price) + "~"))}</span>
+              <span class="price">${esc(item.priceLabel || (item.price != null ? won(item.price) + "~" : "가격 보기"))}</span>
               ${item.origin ? `<span class="origin">${esc(won(item.origin))}</span>` : ""}
             </div>
             <div class="meta ${item.metaClass ? esc(item.metaClass) : ""}">${item.source ? `<span class="src">${esc(item.source)}</span>` : ""}${esc(item.meta)}</div>
@@ -428,6 +522,21 @@
         </a>
       `).join("");
     }
+
+    const searchInput = document.getElementById("search");
+    const searchClear = document.getElementById("searchClear");
+    searchInput.addEventListener("input", () => {
+      query = searchInput.value;
+      searchClear.classList.toggle("show", query.length > 0);
+      render();
+    });
+    searchClear.addEventListener("click", () => {
+      searchInput.value = "";
+      query = "";
+      searchClear.classList.remove("show");
+      render();
+      searchInput.focus();
+    });
 
     document.getElementById("categories").addEventListener("click", (e) => {
       const btn = e.target.closest("[data-cat]");
@@ -459,6 +568,7 @@
       .catch(() => {
         document.getElementById("list").innerHTML =
           `<div class="empty">특가 목록을 불러오지 못했어요. 잠시 뒤 다시 열어 주세요.</div>`;
+        document.getElementById("count").textContent = "";
       });
   </script>
 </body>
