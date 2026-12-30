@@ -78,7 +78,7 @@
   {
     "id": 25,
     "no": "25번",
-    "cat": "ticket",
+    "cat": "tour",
     "rank": 5,
     "latest": 25,
     "img": "images/25-osaka-castle.jpg",
@@ -173,7 +173,7 @@
   {
     "id": 20,
     "no": "20번",
-    "cat": "ticket",
+    "cat": "tour",
     "rank": 10,
     "latest": 20,
     "img": "images/20-camellia.jpg",
@@ -249,7 +249,7 @@
   {
     "id": 16,
     "no": "16번",
-    "cat": "ticket",
+    "cat": "tour",
     "rank": 14,
     "latest": 16,
     "img": "images/16-uljin.jpg",
