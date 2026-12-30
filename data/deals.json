@@ -1,5 +1,24 @@
 [
   {
+    "id": 30,
+    "no": "30번",
+    "cat": "domestic",
+    "rank": 1,
+    "latest": 30,
+    "img": "images/30-nakwon-onsen.jpg",
+    "badge": "객실 욕조",
+    "title": "유성온천 객실 욕조, 대전 낙원온천호텔",
+    "price": 115000,
+    "priceLabel": "1박 115,000원~",
+    "discount": 0,
+    "origin": null,
+    "meta": "쿠팡트래블 실측가 · 프리미엄 스파 · 1월 4~5일 · 무료취소 1/3까지",
+    "metaClass": "",
+    "source": "쿠팡트래블",
+    "href": "https://link.coupang.com/a/jUgjMsLtvM",
+    "checkedAt": "2026-12-31"
+  },
+  {
     "id": 29,
     "no": "29번",
     "cat": "domestic",
