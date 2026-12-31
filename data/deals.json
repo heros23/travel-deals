@@ -1,5 +1,24 @@
 [
   {
+    "id": 32,
+    "no": "32번",
+    "cat": "domestic",
+    "rank": 1,
+    "latest": 32,
+    "img": "images/32-bestlouis-ocean.jpg",
+    "badge": "오션뷰",
+    "title": "오랑대 공원 620m, 베스트 루이스 해밀턴 호텔 오션 테라스",
+    "price": 45495,
+    "priceLabel": "1박 45,495원~",
+    "discount": 0,
+    "origin": null,
+    "meta": "쿠팡트래블 실측가 · 디럭스 오션 · 1월 4~5일 · 조식 불포함",
+    "metaClass": "",
+    "source": "쿠팡트래블",
+    "href": "https://link.coupang.com/a/jUgjMAGYiO",
+    "checkedAt": "2026-12-31"
+  },
+  {
     "id": 31,
     "no": "31번",
     "cat": "domestic",
