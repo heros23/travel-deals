@@ -1,5 +1,24 @@
 [
   {
+    "id": 31,
+    "no": "31번",
+    "cat": "domestic",
+    "rank": 1,
+    "latest": 31,
+    "img": "images/31-withers-jeongdongjin.jpg",
+    "badge": "해돋이",
+    "title": "정동진 해변 도보 10분, 호텔 위더스 정동진",
+    "price": 61210,
+    "priceLabel": "1박 61,210원~",
+    "discount": 0,
+    "origin": null,
+    "meta": "쿠팡트래블 실측가 · 디럭스 더블룸 · 1월 4~5일 · 조식 불포함",
+    "metaClass": "",
+    "source": "쿠팡트래블",
+    "href": "https://link.coupang.com/a/jUgjMGRzI4",
+    "checkedAt": "2026-12-31"
+  },
+  {
     "id": 30,
     "no": "30번",
     "cat": "domestic",
