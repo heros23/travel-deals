@@ -1,5 +1,24 @@
 [
   {
+    "id": 33,
+    "no": "33번",
+    "cat": "domestic",
+    "rank": 1,
+    "latest": 33,
+    "img": "images/33-hallagung-hanok.jpg",
+    "badge": "한옥",
+    "title": "정방폭포 700m, 제주 한옥호텔 한라궁",
+    "price": 74100,
+    "priceLabel": "1박 74,100원~",
+    "discount": 0,
+    "origin": null,
+    "meta": "쿠팡트래블 실측가 · 사랑 B 바다전망 · 1월 4~5일 · 상품평 123",
+    "metaClass": "",
+    "source": "쿠팡트래블",
+    "href": "https://link.coupang.com/a/jUgjMOkZoG",
+    "checkedAt": "2026-12-31"
+  },
+  {
     "id": 32,
     "no": "32번",
     "cat": "domestic",
