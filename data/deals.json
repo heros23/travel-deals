@@ -1,5 +1,24 @@
 [
   {
+    "id": 38,
+    "no": "38번",
+    "cat": "domestic",
+    "rank": 1,
+    "latest": 38,
+    "img": "images/38-andong-queen.jpg",
+    "badge": "조식 포함",
+    "title": "하회마을 4.6km, 안동 퀸 호텔",
+    "price": 54495,
+    "priceLabel": "1박 54,495원~",
+    "discount": 0,
+    "origin": null,
+    "meta": "쿠팡트래블 실측가 · 스탠다드 더블룸 · 1월 6~7일 · 무료취소 1/2까지",
+    "metaClass": "",
+    "source": "쿠팡트래블",
+    "href": "https://link.coupang.com/a/jXALLNVbbM",
+    "checkedAt": "2027-01-02"
+  },
+  {
     "id": 37,
     "no": "37번",
     "cat": "domestic",
