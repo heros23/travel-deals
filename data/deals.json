@@ -1,5 +1,24 @@
 [
   {
+    "id": 36,
+    "no": "36번",
+    "cat": "domestic",
+    "rank": 1,
+    "latest": 36,
+    "img": "images/36-hotel-mallipo.jpg",
+    "badge": "바다 앞",
+    "title": "만리포 해변 40m, 태안 호텔 만리포",
+    "price": 48449,
+    "priceLabel": "1박 48,449원~",
+    "discount": 0,
+    "origin": null,
+    "meta": "쿠팡트래블 실측가 · 스탠다드 더블 · 1월 5~6일 · 상품평 16",
+    "metaClass": "",
+    "source": "쿠팡트래블",
+    "href": "https://link.coupang.com/a/jVVm3FHEqG",
+    "checkedAt": "2027-01-01"
+  },
+  {
     "id": 35,
     "no": "35번",
     "cat": "domestic",
