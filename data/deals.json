@@ -1,5 +1,24 @@
 [
   {
+    "id": 37,
+    "no": "37번",
+    "cat": "domestic",
+    "rank": 1,
+    "latest": 37,
+    "img": "images/37-kensington-pyeongchang.jpg",
+    "badge": "눈썰매·온수풀",
+    "title": "월정사 6.2km, 평창 켄싱턴호텔",
+    "price": 109900,
+    "priceLabel": "1박 109,900원~",
+    "discount": 0,
+    "origin": null,
+    "meta": "쿠팡트래블 실측가 · 디럭스 패밀리 트윈 산전망 · 1월 5~6일 · 상품평 92",
+    "metaClass": "",
+    "source": "쿠팡트래블",
+    "href": "https://link.coupang.com/a/jVVm3MwnVA",
+    "checkedAt": "2027-01-01"
+  },
+  {
     "id": 36,
     "no": "36번",
     "cat": "domestic",
