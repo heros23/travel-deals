@@ -1,5 +1,24 @@
 [
   {
+    "id": 35,
+    "no": "35번",
+    "cat": "domestic",
+    "rank": 1,
+    "latest": 35,
+    "img": "images/35-hound-damyang.jpg",
+    "badge": "조식 포함",
+    "title": "관방제림 1.6km, 담양 하운드호텔 전남담",
+    "price": 62262,
+    "priceLabel": "1박 62,262원~",
+    "discount": 0,
+    "origin": null,
+    "meta": "쿠팡트래블 실측가 · 스탠다드 킹룸 · 1월 5~6일 · 무료취소 1/2까지",
+    "metaClass": "",
+    "source": "쿠팡트래블",
+    "href": "https://link.coupang.com/a/jVVm3x9Xq0",
+    "checkedAt": "2027-01-01"
+  },
+  {
     "id": 34,
     "no": "34번",
     "cat": "domestic",
