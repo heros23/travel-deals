@@ -1,5 +1,24 @@
 [
   {
+    "id": 34,
+    "no": "34번",
+    "cat": "domestic",
+    "rank": 1,
+    "latest": 34,
+    "img": "images/34-oceansoleview-yeongjong.jpg",
+    "badge": "테라스 오션뷰",
+    "title": "영종 해변 레일바이크 660m, 영종도 오션 솔레뷰 호텔",
+    "price": 45695,
+    "priceLabel": "1박 45,695원~",
+    "discount": 0,
+    "origin": null,
+    "meta": "쿠팡트래블 실측가 · 부분 오션뷰 테라스 · 1월 5~6일 · 무료취소 1/1까지",
+    "metaClass": "",
+    "source": "쿠팡트래블",
+    "href": "https://link.coupang.com/a/jVVm3qFgUC",
+    "checkedAt": "2027-01-01"
+  },
+  {
     "id": 33,
     "no": "33번",
     "cat": "domestic",
