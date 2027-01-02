@@ -1,5 +1,24 @@
 [
   {
+    "id": 39,
+    "no": "39번",
+    "cat": "flight",
+    "rank": 1,
+    "latest": 39,
+    "img": "images/39-icn-taipei.jpg",
+    "badge": "인천→타이베이",
+    "title": "인천→타이베이 왕복 항공권",
+    "price": 336100,
+    "priceLabel": "왕복 336,100원~",
+    "discount": 0,
+    "origin": null,
+    "meta": "트립닷컴 실측가 · 1월 20~23일 · 경유 1회 · 직항 445,800원",
+    "metaClass": "",
+    "source": "트립닷컴",
+    "href": "https://kr.trip.com/flights/seoul-to-taipei/tickets-icn-tpe/?dcity=icn&acity=tpe&flighttype=rt&ddate=2027-01-20&rdate=2027-01-23&locale=ko-KR&curr=KRW&Allianceid=6494538&SID=212700930",
+    "checkedAt": "2027-01-02"
+  },
+  {
     "id": 38,
     "no": "38번",
     "cat": "domestic",
