@@ -1,5 +1,24 @@
 [
   {
+    "id": 40,
+    "no": "40번",
+    "cat": "domestic",
+    "rank": 1,
+    "latest": 40,
+    "img": "images/40-maisonde-geojae.jpg",
+    "badge": "복층 객실",
+    "title": "장승포터미널 도보 2분, 호텔 메종드 거제",
+    "price": 44100,
+    "priceLabel": "1박 44,100원~",
+    "discount": 0,
+    "origin": null,
+    "meta": "쿠팡트래블 실측가 · 더블룸(복층) 산전망 · 1월 6~7일 · 잔여 3실",
+    "metaClass": "",
+    "source": "쿠팡트래블",
+    "href": "https://link.coupang.com/a/jXALLUxX7Q",
+    "checkedAt": "2027-01-02"
+  },
+  {
     "id": 39,
     "no": "39번",
     "cat": "flight",
