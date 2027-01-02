@@ -1,5 +1,24 @@
 [
   {
+    "id": 41,
+    "no": "41번",
+    "cat": "flight",
+    "rank": 1,
+    "latest": 41,
+    "img": "images/41-icn-danang.jpg",
+    "badge": "인천→다낭",
+    "title": "인천→다낭 왕복 항공권",
+    "price": 444300,
+    "priceLabel": "왕복 444,300원~",
+    "discount": 0,
+    "origin": null,
+    "meta": "트립닷컴 실측가 · 1월 20~23일 · LCC 직항 5시간 5분",
+    "metaClass": "",
+    "source": "트립닷컴",
+    "href": "https://kr.trip.com/flights/seoul-to-danang/tickets-icn-dad/?dcity=icn&acity=dad&flighttype=rt&ddate=2027-01-20&rdate=2027-01-23&locale=ko-KR&curr=KRW&Allianceid=6494538&SID=212700930",
+    "checkedAt": "2027-01-02"
+  },
+  {
     "id": 40,
     "no": "40번",
     "cat": "domestic",
