@@ -1,5 +1,24 @@
 [
   {
+    "id": 42,
+    "no": "42번",
+    "cat": "overseas",
+    "rank": 1,
+    "latest": 42,
+    "img": "images/42-bugwan-simonseki.jpg",
+    "badge": "배편+호텔",
+    "title": "부산↔시모노세키 3박4일, 부관훼리 선박텔",
+    "price": 219000,
+    "priceLabel": "3박4일 219,000원~",
+    "discount": 0,
+    "origin": null,
+    "meta": "쿠팡트래블 실측가 · 선내 2박+호텔 1박 · 여행자보험 포함 · 1월 10일 출발",
+    "metaClass": "",
+    "source": "쿠팡트래블",
+    "href": "https://link.coupang.com/a/jXALL1dT3I",
+    "checkedAt": "2027-01-02"
+  },
+  {
     "id": 41,
     "no": "41번",
     "cat": "flight",
