@@ -1,5 +1,24 @@
 [
   {
+    "id": 43,
+    "no": "43번",
+    "cat": "flight",
+    "rank": 1,
+    "latest": 43,
+    "img": "images/43-gmp-cju-flight.jpg",
+    "badge": "김포→제주",
+    "title": "김포→제주 편도 항공권",
+    "price": 34200,
+    "priceLabel": "편도 34,200원~",
+    "discount": 0,
+    "origin": null,
+    "meta": "쿠팡트래블 실측가 · 1월 11일부터 · 18:40 · 유류세·공항세 포함 · 위탁 15kg",
+    "metaClass": "",
+    "source": "쿠팡트래블",
+    "href": "https://link.coupang.com/a/jXALL9uG4G",
+    "checkedAt": "2027-01-02"
+  },
+  {
     "id": 42,
     "no": "42번",
     "cat": "overseas",
